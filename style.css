@@ -1,0 +1,18 @@
+:root{--bg:#fff7f9;--card:#ffffff;--ink:#3b3b3b;--muted:#7a7a7a;--accent:#ff87b7;--border:#ffd7e7}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:'Quicksand',system-ui,Segoe UI,Roboto,Arial;background:
+    radial-gradient(700px 500px at -10% -10%, #ffe2ef 0%, transparent 60%),
+    radial-gradient(800px 600px at 110% 0%, #e0f3ff 0%, transparent 60%),
+    var(--bg);color:var(--ink)}
+.top{text-align:center;padding:36px 16px}
+.top h1{margin:0 0 6px;color:#ff6fa8}
+.tag{color:var(--muted)}
+.wrap{max-width:820px;margin:0 auto;padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:var(--card);border:2px solid var(--border);border-radius:18px;box-shadow:0 10px 30px rgba(255,160,200,.25);padding:16px}
+.projects ul{margin:8px 0 0;padding-left:18px}
+.contact a{color:var(--accent)}
+.foot{text-align:center;color:var(--muted);padding:24px 16px}
+@media(max-width:760px){.wrap{grid-template-columns:1fr}}
+
+ 
